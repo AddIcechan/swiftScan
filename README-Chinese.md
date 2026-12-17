@@ -30,6 +30,18 @@
 
 
 
+### Swift Package Manager 安装
+
+在 Xcode 中选择 **File > Add Package Dependencies**，输入：
+
+```text
+https://github.com/MxABC/swiftScan.git
+```
+
+选择包含 `Package.swift` 的分支或提交，将 **swiftScan** 库添加到 App target，然后使用 `import swiftScan`。
+
+Package 仅包含 `Source/` 源码。如需 Demo 的扫码图片，请将 `swiftScan/CodeScan.bundle` 复制到 App 资源中，通过 `LBXScanViewStyle.animationImage` 设置图片。按需在 App 的 `Info.plist` 中配置相机和相册访问用途说明。
+
 ### CocoaPods安装
 
 

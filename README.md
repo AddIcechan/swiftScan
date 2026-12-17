@@ -37,6 +37,18 @@
 
 
 
+### Installation with Swift Package Manager
+
+In Xcode, select **File > Add Package Dependencies** and enter:
+
+```text
+https://github.com/MxABC/swiftScan.git
+```
+
+Select a branch or revision containing `Package.swift` and add the **swiftScan** library to your app target. Then use `import swiftScan`.
+
+The package includes `Source/` only. To use the demo's scan graphics, copy `swiftScan/CodeScan.bundle` into your app's resources and assign images through `LBXScanViewStyle.animationImage`. Add camera and photo library usage descriptions to your app's `Info.plist` as needed.
+
 ### Installation with CocoaPods
 
 
